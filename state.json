@@ -1,4 +1,17 @@
 {
+  "release-3.0.76.1": {
+    "kind": "release_or_supplement",
+    "version": "3.0.76.1",
+    "text": "Бухгалтерия 8 для Казахстана, ред 3.0 3.0.76.1 29.12.2026 8.3.23.2040",
+    "links": [
+      [
+        "3.0.76.1",
+        "https://pro1c.kz/update/?RELEASE_ID=195490"
+      ]
+    ],
+    "supplements": [],
+    "hash": "f4c74d0b9c809b40b41e5eeda262c5d56bbc8330b7488c3d7f09e043701fe42f"
+  },
   "release-3.0.75.1": {
     "kind": "release_or_supplement",
     "version": "3.0.75.1",
